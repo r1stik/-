@@ -1,0 +1,40 @@
+1. I usually wake up early.
+Я зазвичай прокидаюся рано.
+2. My brother enjoys reading books.
+Мій брат любить читати книги.
+3. We visited our friends yesterday.
+Ми відвідали наших друзів учора.
+4. She is learning English every day.
+Вона вивчає англійську щодня.
+5. I would like to travel abroad.
+Я хотів би подорожувати за кордон.
+6. The weather was wonderful last weekend.
+Минулого вихідного погода була чудовою.
+7. He has already finished his homework.
+Він уже закінчив домашнє завдання.
+8. We should help other people.
+Ми повинні допомагати іншим людям.
+9. I have never been to London.
+Я ніколи не був у Лондоні.
+10. They are waiting for the bus.
+Вони чекають на автобус.
+11. My parents work in the city.
+Мої батьки працюють у місті.
+12. She decided to buy a new phone.
+Вона вирішила купити новий телефон.
+13. I enjoy spending time with friends.
+Мені подобається проводити час із друзями.
+14. He wants to become a programmer.
+Він хоче стати програмістом.
+15. We often watch movies together.
+Ми часто дивимося фільми разом.
+16. Learning languages is very useful.
+Вивчення мов дуже корисне.
+17. I forgot to bring my notebook.
+Я забув принести свій зошит.
+18. The children are playing outside.
+Діти граються на вулиці.
+19. You should drink more water.
+Тобі слід пити більше води.
+20. Technology makes our lives easier.
+Технології роблять наше життя простішим.
